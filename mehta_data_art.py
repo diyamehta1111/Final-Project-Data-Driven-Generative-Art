@@ -1,9 +1,3 @@
-"""
-Diya_data_art.py
-
-Concept: Maps dog breed traits to visual elements in a space-themed visualization using Pygame.
-"""
-
 import pygame
 import csv
 import sys
@@ -65,8 +59,7 @@ def load_breeds(filename):
                 for k, v in row.items():
                     val = v.strip() if v else ''
                     
-                    # FIX: The AKC CSV has a blank header for the first column (breed name).
-                    # We map the blank key '' to 'breed'.
+                    
                     if k == '' or k is None:
                         clean_row['breed'] = val
                     else:
@@ -87,6 +80,7 @@ def load_breeds(filename):
     print(f"Successfully loaded {len(breeds)} breeds from CSV.")
     return breeds
 
+#ai generated 
 def create_stars(breeds, width, height):
     """
     Factory function to create objects from data.
@@ -141,6 +135,7 @@ def create_stars(breeds, width, height):
     
     return stars
 
+#ai generated
 def make_constellations(stars):
     """Group individual stars into Constellation objects (Composition)"""
     groups = {}
